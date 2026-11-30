@@ -5,6 +5,14 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.6.3
+
+- **Powiadomienie dla dziecka przed końcem limitu aplikacji** — 5 minut przed końcem limitu aplikacji na ekranie tablet pokazuje „⏳ Za 5 minut koniec czasu na YouTube na dziś” (z prawdziwą liczbą pozostałych minut), a minutę przed — „⏳ Za minutę koniec czasu na YouTube” („Zapisz grę albo dokończ film 🙂”). Każde najwyżej raz dziennie na aplikację (także po restarcie tabletu); po zmianie limitu przez rodzica — od nowa. Bez ostrzeżeń dla aplikacji zablokowanych. Gdy limit się skończy, powiadomienie zastępuje zwykła nakładka limitu.
+- **Przypomnienie minutę przed ciszą nocną i końcem dziennego limitu** („Za minutę pora snu 😴” / „Za minutę koniec czasu na dziś”). Ostrzeżenie 5 minut wcześniej było już wcześniej i działa jak dotąd.
+- Ostrzeżenie minutę przed przerwą — jak dotąd (przełącznik „Ostrzeżenie minutę przed przerwą” w panelu rodzica na tablecie).
+- Włączone od razu po aktualizacji. Wyłączysz je przełącznikiem **„Ostrzeżenia przed końcem limitu”** w „⏰ Czas i aplikacje” (karta dziennego limitu) na tablecie albo na telefonie — telefon pokazuje ten przełącznik, gdy tablet ma już 3.6.3. Po wyłączeniu zostaje tylko ostrzeżenie 5 minut przed ciszą nocną i końcem dziennego limitu.
+- Powiadomienia pokazują się tylko wtedy, gdy na tablecie są dozwolone (Android 13+: zgoda „Powiadomienia” — panel rodzica pyta o nią). Limity aplikacji jak dotąd wymagają zgody „Dostęp do danych o użyciu”.
+
 ## Nowości w 3.6.2
 
 - **Odpowiedź do wyboru trzeba stuknąć dwa razy** — mniej przypadkowych odpowiedzi. Pierwsze stuknięcie zaznacza odpowiedź na pomarańczowo (pod pytaniem: „Stuknij jeszcze raz, żeby zatwierdzić.”), drugie ją zatwierdza; stuknięcie innej odpowiedzi przenosi zaznaczenie. Dotyczy słówek, czytania, ortografii, wiedzy o świecie, dyktanda, czasowników i zadań z matematyki z odpowiedziami do wyboru — w przerwie i w „Zarób minuty”. Wpisywanie (klawiatura z ✓) bez zmian.
