@@ -5,6 +5,11 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.6.2
+
+- **Odpowiedź do wyboru trzeba stuknąć dwa razy** — mniej przypadkowych odpowiedzi. Pierwsze stuknięcie zaznacza odpowiedź na pomarańczowo (pod pytaniem: „Stuknij jeszcze raz, żeby zatwierdzić.”), drugie ją zatwierdza; stuknięcie innej odpowiedzi przenosi zaznaczenie. Dotyczy słówek, czytania, ortografii, wiedzy o świecie, dyktanda, czasowników i zadań z matematyki z odpowiedziami do wyboru — w przerwie i w „Zarób minuty”. Wpisywanie (klawiatura z ✓) bez zmian.
+- Włączone od razu po aktualizacji. Wyłączysz je w panelu rodzica na tablecie albo w ustawieniach przerw na telefonie (**„Potwierdzanie odpowiedzi (2 stuknięcia)”**) — telefon pokazuje ten przełącznik, gdy tablet ma już 3.6.2.
+
 ## Nowości w 3.6.1
 
 - **„Przerwa co … min”** ustawisz teraz co 1 minutę (wcześniej co 5), na tablecie i na telefonie rodzica. Starszy telefon pokaże taką wartość zaokrągloną do 5 minut, ale jej nie zmieni, dopóki nie przesuniesz suwaka.
