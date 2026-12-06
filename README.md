@@ -5,6 +5,14 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.7
+
+- **Ortografia — poziom „Ekspert”**: 150 trudniejszych i rzadszych wyrazów (ó/u, rz/ż, ch/h, z wyjątkami i formami odmienionymi); 7 na 10 zadań z nowych wyrazów, 3 na 10 z poziomu Trudnego. Nigdy nie włącza się sam — wybierz „Ekspert” przy poziomie ortografii.
+- **„Ortografia w zdaniach”** (przełącznik, domyślnie wyłączony): mniej więcej 4 na 10 zadań z ortografii to całe zdanie z zaznaczonym wyrazem z luką — 300 zdań na poziomach Łatwy–Ekspert.
+- **„Posłuchaj i napisz” w ortografii**: gdy jest włączone „Wpisywanie słówek” (poziom ortografii co najmniej Średni), tablet czyta wyraz, a dziecko pisze go na klawiaturze z polskimi literami (ą ć ę ł ń ó ś ź ż). Uwaga: jeśli „Wpisywanie słówek” było już włączone, to ćwiczenie pojawi się w ortografii od razu po aktualizacji.
+- Dyktando i „Posłuchaj i napisz” w ortografii działają tylko, gdy tablet ma **polski głos** (Ustawienia Androida → Zamiana tekstu na mowę → np. Google, pobrany język polski). Bez niego tych zadań po prostu nie ma.
+- Telefon pokazuje nowe opcje, gdy tablet ma już 3.7.
+
 ## Nowości w 3.6.3
 
 - **Powiadomienie dla dziecka przed końcem limitu aplikacji** — 5 minut przed końcem limitu aplikacji na ekranie tablet pokazuje „⏳ Za 5 minut koniec czasu na YouTube na dziś” (z prawdziwą liczbą pozostałych minut), a minutę przed — „⏳ Za minutę koniec czasu na YouTube” („Zapisz grę albo dokończ film 🙂”). Każde najwyżej raz dziennie na aplikację (także po restarcie tabletu); po zmianie limitu przez rodzica — od nowa. Bez ostrzeżeń dla aplikacji zablokowanych. Gdy limit się skończy, powiadomienie zastępuje zwykła nakładka limitu.
