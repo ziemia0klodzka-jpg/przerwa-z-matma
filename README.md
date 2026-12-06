@@ -5,6 +5,10 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.7.1
+
+- **Czytanie — poziom Średni to teraz same zdania** (jedno zdanie po polsku albo po włosku i pytanie do niego), bez słów z obrazkami. Łatwy — słowa, Trudny — krótkie teksty i zdania, Ekspert — dłuższe teksty, jak dotąd.
+
 ## Nowości w 3.7
 
 - **Ortografia — poziom „Ekspert”**: 150 trudniejszych i rzadszych wyrazów (ó/u, rz/ż, ch/h, z wyjątkami i formami odmienionymi); 7 na 10 zadań z nowych wyrazów, 3 na 10 z poziomu Trudnego. Nigdy nie włącza się sam — wybierz „Ekspert” przy poziomie ortografii.
