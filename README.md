@@ -5,6 +5,15 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.7.2
+
+- **🔒 Blokada głośności** — rodzic ustawia poziom, a dziecko nie może go zmienić. Tablet trzyma głośność multimediów (filmy, gry, YouTube, muzyka) dokładnie na wybranym poziomie: przyciski głośności działają tylko na chwilę (pasek głośności mignie i głośność wraca), wyciszenie też jest od razu cofane. Działa także po restarcie tabletu.
+- Gdzie włączyć: na tablecie w panelu rodzica → „⏰ Czas i aplikacje” → karta „🔊 Najwyższa głośność” → „🔒 Zablokuj głośność” (włączenie blokuje na obecnej głośności, suwakiem zmienisz poziom), albo na telefonie rodzica → „Więcej…” na karcie tabletu → „⏰ Czas i harmonogram” → karta „🔊 Głośność” → „Zapisz na tablecie”.
+- Domyślnie wyłączona. Blokada na 0% wycisza tablet (aplikacja ostrzega: „dźwięk będzie wyłączony”). Przy blokadzie „Najwyższa głośność” nie ma znaczenia; po wyłączeniu blokady głośność zostaje, a limit działa jak dotąd.
+- „🔊 Głośność tabletu” z telefonu przy włączonej blokadzie zmienia poziom blokady (blokada zostaje włączona). Karta tabletu na telefonie pokazuje „🔒 zablokowana”.
+- Ograniczenia: dotyczy tylko głośności multimediów — nie dzwonka, powiadomień ani alarmów. Niektóre słuchawki Bluetooth mają własną regulację głośności, której tablet nie kontroluje; system może też nie pozwolić na bardzo głośny dźwięk w słuchawkach.
+- Telefon pokazuje przełącznik, gdy tablet ma już 3.7.2.
+
 ## Nowości w 3.7.1
 
 - **Czytanie — poziom Średni to teraz same zdania** (jedno zdanie po polsku albo po włosku i pytanie do niego), bez słów z obrazkami. Łatwy — słowa, Trudny — krótkie teksty i zdania, Ekspert — dłuższe teksty, jak dotąd.
