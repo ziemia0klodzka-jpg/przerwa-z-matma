@@ -5,6 +5,13 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.7.4
+
+- **📊 Statystyki nauki zawsze z pełnych 14 dni.** Wcześniej przy wielu przedmiotach i rodzajach zadań raport nie mieścił się w jednej wiadomości i tablet obcinał go — telefon dostawał wtedy tylko ostatnie dni (i część rodzajów zadań z matematyki). Teraz tablet wysyła pełny raport (14 dni, wszystkie rodzaje zadań, najtrudniejsze słowa) w zaszyfrowanym załączniku, tak jak logi i kopię postępów.
+- Potrzebny **tablet i telefon 3.7.4**. Z tabletem ze starszą wersją telefon pokaże nad statystykami „Tablet wysłał skrócone statystyki (7 dni) — zaktualizuj tablet do 3.7.4, żeby zobaczyć pełne 14 dni.”; gdyby załącznika nie udało się pobrać (np. po ponad 3 godzinach), zostaje raport skrócony z notką — wtedy wystarczy „🔄 Pobierz nowe”.
+- Nadal **2 wiadomości** z dziennego limitu na jedno pobranie statystyk (prośba i odpowiedź — załącznik jest częścią odpowiedzi). Gdy raport mieści się w wiadomości, idzie jak dotąd, bez załącznika.
+- Podsumowanie tygodnia bez zmian (ma własny, krótki raport).
+
 ## Nowości w 3.7.3
 
 - **🎧 Głośność w czasie nauki** — osobna głośność na lekcje: w przerwie z zadaniami i w „➕ Zarób minuty” tablet ustawia głośność wybraną przez rodzica (np. głośniej, żeby było słychać czytane słowa, dyktando i „Posłuchaj i napisz”) i dziecko jej nie zmieni — tak jak przy blokadzie. Po nauce wraca zablokowana głośność (gdy „🔒 Zablokuj głośność” jest włączona) albo głośność sprzed nauki — także gdy nauka ją podgłośniła.
@@ -151,8 +158,8 @@ Telefon rodzica i tablety rozmawiają przez darmowy przekaźnik ntfy.sh. Przyjmu
 na dobę z jednej sieci** (telefon i tablety w tym samym Wi-Fi dzielą jeden limit). Od wersji 3.2.1 aplikacja
 wysyła ich kilka razy mniej, a po wyczerpaniu limitu pokazuje prawdziwy powód i godzinę odnowienia
 (zamiast „brak internetu”). Szczegóły: panel rodzica → menu → **🩺 Diagnostyka**. Do czasu odnowienia
-polecenia wyślesz z telefonu przez dane komórkowe. Pobranie statystyk nauki (od 3.3) albo raportu aplikacji
-(od 3.4) to 2 wiadomości; podsumowanie tygodnia — 1 wiadomość na tablet tygodniowo. Od 3.5 pobranie logów
+polecenia wyślesz z telefonu przez dane komórkowe. Pobranie statystyk nauki (od 3.3; od 3.7.4 pełny raport
+w załączniku odpowiedzi) albo raportu aplikacji (od 3.4) to 2 wiadomości; podsumowanie tygodnia — 1 wiadomość na tablet tygodniowo. Od 3.5 pobranie logów
 z tabletu albo „Zrób kopię teraz” to też 2 wiadomości, a cotygodniowa kopia postępów (jeśli ją włączysz) — 1 wiadomość
 na tablet tygodniowo.
 
