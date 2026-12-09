@@ -5,6 +5,14 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.7.3
+
+- **🎧 Głośność w czasie nauki** — osobna głośność na lekcje: w przerwie z zadaniami i w „➕ Zarób minuty” tablet ustawia głośność wybraną przez rodzica (np. głośniej, żeby było słychać czytane słowa, dyktando i „Posłuchaj i napisz”) i dziecko jej nie zmieni — tak jak przy blokadzie. Po nauce wraca zablokowana głośność (gdy „🔒 Zablokuj głośność” jest włączona) albo głośność sprzed nauki — także gdy nauka ją podgłośniła.
+- Blokada głośności działa teraz „poza nauką” (przełącznik nazywa się „🔒 Zablokuj głośność (poza nauką)”); bez głośności w czasie nauki blokada działa wszędzie, jak w 3.7.2. Ekrany blokady, ciszy nocnej, limitu aplikacji i wiadomości od rodzica nie są nauką.
+- Gdzie włączyć: na tablecie w panelu rodzica → „⏰ Czas i aplikacje” → karta głośności → „🎧 Głośność w czasie nauki” (przełącznik i suwak), albo na telefonie rodzica → „Więcej…” na karcie tabletu → „⏰ Czas i harmonogram” → karta „🔊 Głośność” → „Zapisz na tablecie”.
+- Domyślnie wyłączona. W czasie nauki „Najwyższa głośność” nie ma znaczenia (rodzic ustawił poziom wprost); „🔊 Głośność tabletu” z telefonu w czasie nauki (bez blokady) ustawia głośność na po nauce. Karta tabletu na telefonie pokazuje „🎧 nauka 80%”.
+- Telefon pokazuje przełącznik, gdy tablet ma już 3.7.3.
+
 ## Nowości w 3.7.2
 
 - **🔒 Blokada głośności** — rodzic ustawia poziom, a dziecko nie może go zmienić. Tablet trzyma głośność multimediów (filmy, gry, YouTube, muzyka) dokładnie na wybranym poziomie: przyciski głośności działają tylko na chwilę (pasek głośności mignie i głośność wraca), wyciszenie też jest od razu cofane. Działa także po restarcie tabletu.
