@@ -5,6 +5,17 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.8 — czytanie bez uczenia się odpowiedzi na pamięć
+
+- **Długa rotacja w czytaniu.** To samo ćwiczenie (i ten sam tekst) wraca dopiero wtedy, gdy dziecko zobaczy co najmniej 3/4 ćwiczeń swojego poziomu — wcześniej wracało już po 24 godzinach. Tablet pamięta pokazania (także sprzed aktualizacji — z ostatniej doby; zmiana daty w tablecie ich nie kasuje); ćwiczenia, których dziecko jeszcze nie widziało, są pierwsze w kolejce.
+- **Kilka pytań do jednego tekstu** — gdy tekst wraca, dziecko dostaje do niego inne pytanie. W jednej przerwie najwyżej jedno pytanie do danego tekstu.
+- **Historyjki z losowymi imionami** (poziomy Średni–Ekspert, po polsku i po włosku): ok. 1/3 ćwiczeń to krótkie teksty, w których imiona i szczegóły losują się przy każdym pokazaniu („Ola ma kota, a Kuba ma psa.” — „Kto ma psa?”), więc odpowiedzi nie da się zapamiętać. Ta sama historyjka najwyżej raz na przerwę; w statystykach każda wersja liczy się jako inne ćwiczenie (dlatego „różnych” może być więcej niż „pula”).
+- **Czytanie po włosku, poziom Średni:** dochodzi „Co znaczy to zdanie?” — włoskie zdanie i cztery polskie tłumaczenia (ok. 1/3 zdań). Błędne odpowiedzi losują się za każdym razem i często są podobne do poprawnej, więc trzeba przeczytać całe zdanie.
+- **Dużo nowych tekstów:** po polsku ok. 1230 nowych pytań (poziomy Średni–Ekspert), po włosku ok. 1180 — także po 2 nowe pytania do każdego dotychczasowego tekstu z poziomów Trudny i Ekspert.
+- **Bez obrazka przy tekście** (poziomy Średni–Ekspert) — obrazek często podpowiadał odpowiedź (np. 🐍, gdy odpowiedź brzmiała „węża”).
+- **Czytanie po polsku, poziom Łatwy:** dochodzi kilkaset nowych słów (polskie nazwy obrazków ze słówek włoskich i angielskich).
+- Bez nowych ustawień. Wystarczy zaktualizować tablet; z telefonem 3.8 opis powtórek w czytaniu w statystykach jest dokładniejszy. Pula ćwiczeń czytania w statystykach jest teraz większa.
+
 ## Nowości w 3.7.4
 
 - **📊 Statystyki nauki zawsze z pełnych 14 dni.** Wcześniej przy wielu przedmiotach i rodzajach zadań raport nie mieścił się w jednej wiadomości i tablet obcinał go — telefon dostawał wtedy tylko ostatnie dni (i część rodzajów zadań z matematyki). Teraz tablet wysyła pełny raport (14 dni, wszystkie rodzaje zadań, najtrudniejsze słowa) w zaszyfrowanym załączniku, tak jak logi i kopię postępów.
