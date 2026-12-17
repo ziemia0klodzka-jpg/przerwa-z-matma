@@ -5,6 +5,16 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.8.1 — łagodniejsze poziomy czytania
+
+- **Mniejszy przeskok między poziomami czytania.** Dotąd po słowach (Łatwy) od razu przychodziły długie zdania, a na Trudnym — teksty z kilku zdań. Teraz: **Łatwy** — słowa, **Średni** — krótkie zdania (do 7 słów), **Trudny** — długie zdania (od 8 słów), **Ekspert** — krótkie teksty z kilku zdań (2–3 albo 4–5 zdań).
+- **Nowe krótkie zdania:** po 300 po polsku i po włosku (4–7 słów) — na Średnim jest ich teraz ok. 450 po polsku i ok. 420 po włosku (plus historyjki i, po włosku, ok. 450 krótkich zdań „Co znaczy to zdanie?”).
+- Poziomy się nie mieszają: Średni nie dostaje długich zdań, Trudny — tekstów z kilku zdań, a Ekspert — pojedynczych zdań.
+- **Historyjki z losowymi imionami:** na Średnim jedno krótkie zdanie o jednej osobie i pytanie „co” („Ola ma kota.” — „Co ma Ola?”), na Trudnym dwie osoby w jednym zdaniu, na Ekspercie kilka zdań.
+- **Czytanie po włosku, „Co znaczy to zdanie?”:** na Średnim krótkie zdania (błędne odpowiedzi też z krótkich zdań), na Trudnym dłuższe.
+- Wybrany poziom zostaje ten sam, zmienia się tylko to, co dziecko na nim dostaje: na Średnim są teraz krótsze zdania, a na Trudnym pojedyncze długie zdania zamiast tekstów — teksty z kilku zdań są na poziomie Ekspert. Warto sprawdzić, czy poziom nadal pasuje.
+- Nowe nazwy poziomów: „Średni (krótkie zdania)”, „Trudny (długie zdania)”, „Ekspert (kilka zdań)” — na telefonie rodzica po zainstalowaniu tam wersji 3.8.1 (starsza aplikacja na telefonie pokazuje dawne nazwy, ale ustawia te same poziomy).
+
 ## Nowości w 3.8 — czytanie bez uczenia się odpowiedzi na pamięć
 
 - **Długa rotacja w czytaniu.** To samo ćwiczenie (i ten sam tekst) wraca dopiero wtedy, gdy dziecko zobaczy co najmniej 3/4 ćwiczeń swojego poziomu — wcześniej wracało już po 24 godzinach. Tablet pamięta pokazania (także sprzed aktualizacji — z ostatniej doby; zmiana daty w tablecie ich nie kasuje); ćwiczenia, których dziecko jeszcze nie widziało, są pierwsze w kolejce.
