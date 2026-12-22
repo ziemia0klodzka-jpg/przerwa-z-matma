@@ -5,6 +5,14 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.8.2 — czytanie bez porównywania odpowiedzi z tekstem
+
+- **Najpierw tekst, potem pytanie.** Dziecko widzi samo zdanie albo tekst. Po „Przeczytane — pokaż pytanie” tekst znika i dopiero wtedy pojawia się pytanie z odpowiedziami — nie da się już szukać odpowiedzi w tekście. Tak samo po polsku i po włosku.
+- Przycisk „Przeczytane” działa dopiero po chwili, zależnie od długości tekstu (od 1,5 do 12 sekund).
+- **Do tekstu można wrócić jeden raz**, ale wtedy znikają odpowiedzi.
+- Po odpowiedzi tekst pojawia się znowu, obok poprawnej odpowiedzi.
+- Bez zmian: pojedyncze słowa z obrazkami i włoskie „Co znaczy to zdanie?”.
+
 ## Nowości w 3.8.1 — łagodniejsze poziomy czytania
 
 - **Mniejszy przeskok między poziomami czytania.** Dotąd po słowach (Łatwy) od razu przychodziły długie zdania, a na Trudnym — teksty z kilku zdań. Teraz: **Łatwy** — słowa, **Średni** — krótkie zdania (do 7 słów), **Trudny** — długie zdania (od 8 słów), **Ekspert** — krótkie teksty z kilku zdań (2–3 albo 4–5 zdań).
