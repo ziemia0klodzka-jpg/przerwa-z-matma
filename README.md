@@ -5,6 +5,15 @@ dziecko rozwiązuje zadania z matematyki (klasy 1–3, od 3.6 także klasa 4; r�
 ze słówek włoskich i angielskich (obrazek + 4 odpowiedzi z wymową) i — od wersji 3.3 — z czytania ze zrozumieniem
 po polsku i po włosku. Ustawienia chroni PIN rodzica.
 
+## Nowości w 3.8.3 — pytania, których nie da się odgadnąć po słowie z tekstu
+
+- **Prawie 1500 nowych pytań do czytania** (ok. 1370 po polsku, 85 po włosku). Dotąd zwykle tylko poprawna odpowiedź zawierała słowo z tekstu, więc dziecko mogło ją rozpoznać bez rozumienia. Teraz trzeba zrozumieć, co się przeczytało: „Pies sąsiadów szczeka na listonosza.” — „Czym zajmuje się ten człowiek?” — „roznosi pocztę”.
+- **Pytania są dalej proste:** krótkie zdania, codzienne sytuacje, jedna poprawna odpowiedź.
+- Czasem słowo z tekstu jest w błędnej odpowiedzi, więc wybieranie znajomego słowa się nie opłaca.
+- Z polskiego poziomu Średniego zniknęły najprostsze historyjki z losowym imieniem („Ola ma kota.” — „Co ma Ola?”).
+- **Tekst znowu zostaje widoczny przy pytaniu.** Znika tylko w historyjkach z losowymi imionami, bo tam odpowiedź jest wprost w tekście (można do niego wrócić raz).
+- **Historyjki o dwóch osobach (polski poziom Trudny)** pytają teraz „Co jest prawdą?”, a w odpowiedziach są te same imiona i rzeczy, tylko pomieszane — trzeba wiedzieć, kto co ma. Imiona i treść losują się za każdym razem, więc nie da się ich nauczyć na pamięć.
+
 ## Nowości w 3.8.2 — czytanie bez porównywania odpowiedzi z tekstem
 
 - **Najpierw tekst, potem pytanie.** Dziecko widzi samo zdanie albo tekst. Po „Przeczytane — pokaż pytanie” tekst znika i dopiero wtedy pojawia się pytanie z odpowiedziami — nie da się już szukać odpowiedzi w tekście. Tak samo po polsku i po włosku.
